@@ -43,3 +43,5 @@ By reason of something license issue, you can not include these CODECS in your r
 - AC3
 - EAC3
 - MLP
+
+But you can change including parser, demuxer and decoder in config-ffmpeg.sh. (Absolutely not recommended)
