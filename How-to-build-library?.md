@@ -34,6 +34,7 @@ Currently x86_atom not makes result. it will be fixed in shortly.
 ### After complete to buil a library ###
 You should check your built library on "libs" directory in each different targets.
 
+---
 ### Is included DTS ? ###
 Never.<br>
 By reason of something license issue, you can not include these CODECS in your releasing app.
